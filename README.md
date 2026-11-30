@@ -29,3 +29,4 @@ Repositorio de prácticas del curso IFCT0134 de Ironhack.
 | 01 | Mi repositorio del curso | Este README |
 | 02 | Mi primer notebook | [sesion-02-primer-notebook.ipynb](practicas/sesion_02_primer_notebook.ipynb) |
 | 03 | Mi segundo notebook |[sesion_03_tipos_de_datos.ipynb](practicas/sesion_03_tipos_de_datos.ipynb) |
+| 04 |Condicionales y bucles: clasificación, acumulación, conteo y agrupación de datos |[04_condicionales_y_bucles.ipynb](/practicas/04_condicionales_y_bucles.ipynb)
