@@ -31,3 +31,4 @@ Repositorio de prácticas del curso IFCT0134 de Ironhack.
 | 03 | Mi segundo notebook |[sesion_03_tipos_de_datos.ipynb](practicas/sesion_03_tipos_de_datos.ipynb) |
 | 04 |Condicionales y bucles: clasificación, acumulación, conteo y agrupación de datos |[sesion-04-condicionales-y-bucles.ipynb](/practicas/sesion-04-condicionales-y-bucles.ipynb)|
 | 05 | Mini Pipeline de dato | [sesion_05_mini_pipeline.ipynb](practicas/sesion_05_mini_pipeline.ipynb)|
+| 06 | Pandas | [sesion_06_pandas.ipynb](practicas/sesion_06_pandas.ipynb) |
